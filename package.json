@@ -1,0 +1,19 @@
+{
+  "name": "birthday-wish-web-app",
+  "version": "1.0.0",
+  "description": "A modern static birthday wish web application built with HTML, CSS, and vanilla JavaScript.",
+  "private": true,
+  "scripts": {
+    "start": "echo Open index.html in your browser",
+    "build": "echo Static site ready"
+  },
+  "keywords": [
+    "birthday",
+    "static-site",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT"
+}

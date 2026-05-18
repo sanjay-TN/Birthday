@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A cinematic birthday surprise website for an elder sister."
+    />
+    <title>A Birthday Surprise For My Sister</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="loader" id="loader" aria-label="Loading birthday surprise">
+      <div class="loader-ring"></div>
+      <p>Preparing something beautiful...</p>
+    </div>
+
+    <div class="cursor-glow" id="cursorGlow"></div>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="ambient ambient-three"></div>
+
+    <canvas id="starsCanvas" aria-hidden="true"></canvas>
+    <canvas id="effectsCanvas" aria-hidden="true"></canvas>
+
+    <main>
+      <section
+        class="intro-screen screen is-active"
+        id="introScreen"
+        aria-labelledby="introTitle"
+      >
+        <div class="intro-content glass-panel">
+          <p class="scene-label">From your little brother</p>
+          <h1 id="introTitle">
+            A Special Surprise For The Best Sister In The World
+            <span>&#10084;&#65039;</span>
+          </h1>
+          <p class="intro-text">
+            Tonight, this little corner of the internet is made only for you,
+            with love, memories, music, lights, and a birthday wish straight
+            from the heart.
+          </p>
+
+          <form class="name-form intro-dashboard" id="nameForm">
+            <div class="dashboard-top">
+              <div>
+                <span class="dashboard-dot"></span>
+                <span class="dashboard-status">Personal celebration portal</span>
+              </div>
+              <span class="dashboard-pill">Secure surprise</span>
+            </div>
+
+            <label for="personName">Enter Your Beautiful Name</label>
+            <div class="input-wrap">
+              <span class="input-icon" aria-hidden="true">01</span>
+              <input
+                id="personName"
+                name="personName"
+                type="text"
+                maxlength="28"
+                placeholder="Enter name to continue"
+                autocomplete="off"
+                required
+              />
+              <button class="primary-btn" type="submit">
+                Open Surprise
+              </button>
+            </div>
+            <div class="dashboard-lines" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <p class="micro-copy">
+              Music starts after your click, so the surprise works smoothly in
+              every browser.
+            </p>
+          </form>
+        </div>
+        <div class="intro-orbit" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </section>
+
+      <section
+        class="surprise-screen screen"
+        id="surpriseScreen"
+        aria-labelledby="mainWish"
+      >
+        <div class="floating-layer" id="floatingLayer" aria-hidden="true"></div>
+
+        <button
+          class="music-control"
+          id="musicBtn"
+          type="button"
+          aria-label="Pause music"
+        >
+          <span id="musicIcon">Pause Music</span>
+        </button>
+
+        <section class="hero-scene section-block">
+          <div class="hero-copy">
+            <p class="scene-label">Birthday sequence unlocked</p>
+            <h2 id="mainWish">
+              Happy Birthday, <span class="sister-name">Sister</span>
+              <span>&#10084;&#65039;</span>
+            </h2>
+            <p class="brother-line">
+              From your little brother, with endless love.
+            </p>
+            <p class="typing-message" id="typingMessage" aria-live="polite"></p>
+          </div>
+
+          <div class="cake-stage" aria-label="Animated birthday cake">
+            <div class="cake-glow"></div>
+            <div class="cake">
+              <div class="candle candle-left"><span class="flame"></span></div>
+              <div class="candle candle-center">
+                <span class="flame"></span>
+              </div>
+              <div class="candle candle-right"><span class="flame"></span></div>
+              <div class="cake-top"></div>
+              <div class="cake-layer layer-one">
+                <span class="drip drip-one"></span>
+                <span class="drip drip-two"></span>
+                <span class="drip drip-three"></span>
+              </div>
+              <div class="cake-layer layer-two"></div>
+              <div class="cake-plate"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="letter-section section-block">
+          <article class="glass-panel emotional-letter reveal-card">
+            <p class="scene-label">A message I do not say enough</p>
+            <h3>
+              Dear <span class="sister-name">Sister</span>, you mean more to me
+              than words can ever explain.
+            </h3>
+            <div class="letter-text">
+              <p>
+                You are not just my sister. You are my best friend, my support
+                system, my happiness, and one of the biggest blessings in my
+                life.
+              </p>
+              <p>
+                Thank you for always caring for me, supporting me, protecting
+                me, understanding me, and making my life more beautiful just by
+                being in it.
+              </p>
+              <p>
+                I may not say it often, but I am truly lucky to have you. Your
+                love has been one of the safest places in my life.
+              </p>
+              <p>
+                On your birthday, I pray that every silent dream in your heart
+                finds its way to you, every tear turns into strength, and every
+                day ahead gives you a reason to smile.
+              </p>
+            </div>
+          </article>
+        </section>
+
+        <section
+          class="memories-section section-block"
+          aria-labelledby="memoryTitle"
+        >
+          <div class="section-heading">
+            <p class="scene-label">Little memories, big love</p>
+            <h3 id="memoryTitle">A Sister Like You Is A Blessing 💫</h3>
+          </div>
+
+          <div class="memory-gallery">
+            <figure class="memory-frame tilt-left reveal-card">
+              <img
+                src="assets/photos/memory-1.jpeg"
+                alt="Placeholder memory one"
+              />
+              <!-- <figcaption>Our childhood laughs</figcaption> -->
+            </figure>
+            <figure class="memory-frame tilt-right reveal-card">
+              <img
+                src="assets/photos/memory-2.jpeg"
+                alt="Placeholder memory two"
+              />
+              <!-- <figcaption>Your caring heart</figcaption> -->
+            </figure>
+            <figure class="memory-frame tilt-left reveal-card">
+              <img
+                src="assets/photos/memory-3.jpeg"
+                alt="Placeholder memory three"
+              />
+              <!-- <figcaption>Every festival together</figcaption> -->
+            </figure>
+            <figure class="memory-frame tilt-right reveal-card">
+              <img
+                src="assets/photos/memory-4.jpeg"
+                alt="Placeholder memory four"
+              />
+              <!-- <figcaption>My forever guide</figcaption> -->
+            </figure>
+          </div>
+        </section>
+
+        <section class="blessings-section section-block">
+          <div class="blessing-card reveal-card">
+            <span>01</span>
+            <h4>For Your Smile</h4>
+            <p>
+              May it always stay bright, peaceful, and full of the kind of
+              happiness you deserve every single day.
+            </p>
+          </div>
+          <div class="blessing-card reveal-card">
+            <span>02</span>
+            <h4>For Your Dreams</h4>
+            <p>
+              May every dream you carry quietly receive courage, timing, and a
+              path that feels made for you.
+            </p>
+          </div>
+          <div class="blessing-card reveal-card">
+            <span>03</span>
+            <h4>For Your Heart</h4>
+            <p>
+              May life return to you all the care, patience, warmth, and love
+              you have always given to others.
+            </p>
+          </div>
+        </section>
+
+        <section class="final-scene section-block" aria-labelledby="finalTitle">
+          <div class="final-panel glass-panel reveal-card">
+            <p class="scene-label">Final surprise</p>
+            <h3 id="finalTitle">
+              Happy Birthday My Dear Sister <span>&#10084;&#65039;</span>
+            </h3>
+            <blockquote id="quoteText">
+              No matter how old we grow, you will always be my superhero.
+            </blockquote>
+            <p class="signature">
+              From Your Little Brother <span>&#128150;</span>
+            </p>
+            <button class="secondary-btn" id="restartBtn" type="button">
+              Replay The Surprise
+            </button>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <audio
+      id="birthdayMusic"
+      src="assets/music.mpeg"
+      preload="auto"
+      loop
+    ></audio>
+    <script src="script.js"></script>
+  </body>
+</html>
